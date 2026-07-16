@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+<body>
+
+    <div class="container">
+     <h2>Student Registration</h2>
+    <form id="registrationForm">
+
+<div class="form-group">
+         <label for="firstName" class="required">First Name</label>
+         <input type="text" id="firstName">
+</div>
+
+<div class="form-group">
+         <label for="lastName" class="required">Last Name</label>
+         <input type="text" id="lastName"
+</div>      
+  <div class="form-group">
+         <label for="studentId" class="required">Student ID</label>
+         <input type="text" id="studentId" placeholder="e.g., 20-XXXXX-1">
+ </div>
+
+  <div class="form-group">
+                <label for="email" class="required">Email</label>
+               <input type="text" id="email" placeholder="username@student.aiub.edu">
+  </div>
+
+ <div class="form-group">
+                <label for="credits" class="required">Credits Completed</label>
+                <input type="number" id="credits" placeholder="0 - 147">
+</div>
+
+ <div class="form-group">
+                <label for="department" class="required">Department</label>
+                <select id="department">
+                    <option value="">-- Select Department --</option>
+                    <option value="FST (CS/CSE)">FST (CS/CSE)</option>
+                    <option value="FE (EEE/CoE)">FE (EEE/CoE)</option>
+                    <option value="FBA (BBA)">FBA (BBA)</option>
+                    <option value="FASS (English/Law)">FASS (English/Law)</option>
+                </select>
+  </div>
+
+     <div id="errorDisplay" class="error-message"></div>
+
+     <div class="btn-container">
+     <button type="submit">Register Student</button>
+     </div>
+     </form>
+    </div>
+
+    <div class="list-container">
+        <h2>Registered Student List</h2>
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Student ID</th>
+                    <th>Email</th>
+                    <th>Credits</th>
+                    <th>Department</th>
+             </tr>
+            </thead>
+            <tbody id="studentListBody">
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script1.js"></script>
+</body>
+</html>
